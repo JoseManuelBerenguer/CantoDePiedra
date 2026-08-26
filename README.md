@@ -24,3 +24,9 @@ All the images of the island of La Palma produced by the application are derived
 At this stage, the images of the island shown above are generated. On the right-hand side of the central area of the patch, in addition to the object that generates the NURBS, one can see the controls for the camera, the camera target, and the position and rotation of the island.
 
 Once normalised to values between 0 and 1, the NURBS image is sent outside the patch so that another structure can analyse this information and transform it into sound. To perform this operation, the patch takes each line of the matrix and reverses it. The original and reversed versions are then concatenated to form a matrix that can be interpreted as a spectrum by an inverse Fast Fourier Transform algorithm.
+
+# Getting started
+
+Download and uncompress the zip file and runt the 0.cantodepiedra.maxpat document in a Max environment. 
+
+Please, consider that this is an old application that could not run properly in new operating systems. It has been tested on Max 9.1.4 on a M2 MacBook Pro under Sequoia 15.5 (24F74)
